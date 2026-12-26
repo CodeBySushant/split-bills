@@ -1,0 +1,181 @@
+:root {
+  --ink: #1c2620;
+  --muted: #5b675f;
+  --line: #dbe1dc;
+  --brand: #14532d;
+  --negative: #b3361b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6f3;
+  color: var(--ink);
+  font: 16px/1.5 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+header a {
+  margin-right: auto;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.login {
+  max-width: 24rem;
+  padding-top: 12vh;
+}
+
+h1 {
+  margin: 0.25rem 0 1rem;
+  font-size: 1.75rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+a {
+  color: var(--brand);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.panel {
+  margin-bottom: 1rem;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+}
+
+small {
+  display: block;
+}
+
+small,
+.hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.positive {
+  color: var(--brand);
+}
+
+.negative {
+  color: var(--negative);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.6rem;
+  border: 1px solid #98a59c;
+  border-radius: 7px;
+  background: #fff;
+  font: inherit;
+  font-weight: 400;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 400;
+}
+
+.check input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0;
+}
+
+button {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--brand);
+  border-radius: 7px;
+  background: var(--brand);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.secondary {
+  flex-shrink: 0;
+  width: auto;
+  padding: 0.4rem 0.8rem;
+  background: #fff;
+  color: var(--brand);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.message {
+  padding: 0.6rem 0.8rem;
+  border-radius: 7px;
+}
+
+.success {
+  background: #e3f3e8;
+  color: #0f5a2c;
+}
+
+.error {
+  background: #fbe9e4;
+  color: #8f2710;
+}
+
+/* One column on mobile. */
+@media (max-width: 44rem) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
